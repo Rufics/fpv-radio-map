@@ -11,7 +11,7 @@
     "@commitlint/cli": "21.2.4",
     "@commitlint/config-conventional": "21.2.4",
     "@semantic-release/exec": "7.1.0",
-    "@semantic-release/github": "12.0.10",
+    "@semantic-release/github": "12.0.11",
     "conventional-changelog-conventionalcommits": "10.4.1",
     "semantic-release": "25.0.9"
   }
